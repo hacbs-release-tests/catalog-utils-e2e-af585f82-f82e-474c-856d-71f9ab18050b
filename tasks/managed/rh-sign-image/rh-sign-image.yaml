@@ -152,7 +152,7 @@ spec:
           value: $(params.sourceDataArtifact)
 
     - name: sign-image
-      image: quay.io/konflux-ci/release-service-utils@sha256:3cb03b14ac9d90ff27070036ce2b50712e65aa285daeb28852254a745bb25dfc
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:f34bc37a8feff4f6f9e95d27baea6d2120308896cf38229f3efb841eed0f1a5d
       computeResources:
         limits:
           memory: 4Gi
